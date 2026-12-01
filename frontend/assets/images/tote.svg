@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F3EC"/>
+      <stop offset="100%" stop-color="#ECE6DB"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A45E3B"/>
+      <stop offset="100%" stop-color="#7B3F22"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="675" rx="165" ry="20" fill="rgba(24,22,21,0.1)"/>
+  <!-- Handles -->
+  <path d="M228 310 C228 155, 372 155, 372 310" fill="none" stroke="#6E371C" stroke-width="18" stroke-linecap="round"/>
+  <path d="M240 310 C240 170, 360 170, 360 310" fill="none" stroke="#92502F" stroke-width="14" stroke-linecap="round"/>
+  <!-- Structured Tote Body -->
+  <path d="M150 300 L450 300 L422 645 C420 658, 408 666, 395 666 L205 666 C192 666, 180 658, 178 645 Z" fill="url(#leather)"/>
+  <!-- Top Seam & Brass Snap -->
+  <path d="M158 316 L442 316" stroke="#BA7652" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="300" cy="342" r="7" fill="#D5B67C"/>
+  <!-- Subtle Gusset Line -->
+  <path d="M196 316 L210 654 M404 316 L390 654" stroke="#6D371C" stroke-width="1.5" opacity="0.55"/>
+</svg>

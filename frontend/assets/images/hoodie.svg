@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F3EC"/>
+      <stop offset="100%" stop-color="#ECE6DB"/>
+    </linearGradient>
+    <linearGradient id="fabric" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B636C"/>
+      <stop offset="100%" stop-color="#3E444B"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="690" rx="150" ry="18" fill="rgba(24,22,21,0.08)"/>
+  <!-- Hood -->
+  <path d="M235 160 C235 105, 365 105, 365 160 L355 210 C320 228, 280 228, 245 210 Z" fill="#474E56"/>
+  <path d="M255 155 C262 122, 338 122, 345 155 C330 185, 270 185, 255 155 Z" fill="#2F353B"/>
+  <!-- Body & Sleeves -->
+  <path d="M240 190 L132 235 L82 470 L142 486 L186 310 L186 645 L414 645 L414 310 L458 486 L518 470 L468 235 L360 190 C322 212, 278 212, 240 190 Z" fill="url(#fabric)"/>
+  <!-- Ribbed Cuffs & Hem -->
+  <rect x="186" y="615" width="228" height="34" rx="2" fill="#3B4148"/>
+  <path d="M84 456 L144 472 L139 492 L79 476 Z" fill="#3B4148"/>
+  <path d="M456 472 L516 456 L521 476 L461 492 Z" fill="#3B4148"/>
+  <!-- Kangaroo Pocket -->
+  <path d="M225 468 L375 468 L392 565 L208 565 Z" fill="#464D54" stroke="#363C42" stroke-width="2"/>
+  <path d="M188 295 L188 615 M412 295 L412 615" stroke="#363C42" stroke-width="1.5" stroke-dasharray="4 4"/>
+</svg>

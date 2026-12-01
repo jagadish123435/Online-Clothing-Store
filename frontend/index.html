@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATELIER VERA — Contemporary Clothing &amp; Essentials</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="announcement-bar">
+      Complimentary shipping on orders over $150 &nbsp;·&nbsp; Use code
+      <strong>WELCOME10</strong> for 10% off or <strong>ATELIER20</strong> on $150+
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-logo" id="resetHomeBtn">ATELIER VERA</a>
+
+        <nav class="main-nav" aria-label="Primary categories">
+          <button class="nav-link active" data-gender="All" data-category="All">Shop All</button>
+          <button class="nav-link" data-gender="Women" data-category="All">Women</button>
+          <button class="nav-link" data-gender="Men" data-category="All">Men</button>
+          <button class="nav-link" data-gender="All" data-category="Outerwear">Outerwear</button>
+          <button class="nav-link" data-gender="All" data-category="Essentials">Essentials</button>
+          <button class="nav-link" data-gender="All" data-category="Accessories">Accessories</button>
+        </nav>
+
+        <div class="header-actions">
+          <div class="search-box">
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Search coats, merino, linen..."
+              aria-label="Search clothing catalog"
+            />
+          </div>
+          <button class="icon-btn" id="accountBtn" aria-label="Account and orders">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6" />
+            </svg>
+            <span class="action-label" id="accountLabel">Account</span>
+          </button>
+          <button class="icon-btn" id="wishlistFilterBtn" aria-label="Saved items">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 20.5s-7.5-4.7-9.2-9C1.5 8.1 3.7 4.5 7.3 4.5c2 0 3.7 1.1 4.7 2.6 1-1.5 2.7-2.6 4.7-2.6 3.6 0 5.8 3.6 4.5 7-1.7 4.3-9.2 9-9.2 9z" />
+            </svg>
+            <span class="badge" id="wishlistCount">0</span>
+          </button>
+          <button class="icon-btn cart-trigger" id="openCartBtn" aria-label="Open shopping bag">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M6 7h12l1 13H5L6 7z" />
+              <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+            </svg>
+            <span class="action-label">Bag</span>
+            <span class="badge" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-media">
+          <img
+            src="assets/images/hero.jpg"
+            alt="Atelier Vera Autumn/Winter editorial lookbook"
+            onerror="this.style.display='none'"
+          />
+          <div class="hero-scrim"></div>
+        </div>
+        <div class="container hero-content">
+          <span class="eyebrow">AUTUMN / WINTER COLLECTION</span>
+          <h1>Architectural tailoring for <em>everyday</em> permanence.</h1>
+          <p>
+            Small-batch silhouettes crafted from virgin Italian wool, Belgian flax linen, and
+            GOTS-certified organic cotton.
+          </p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-primary">Explore Collection</a>
+            <button class="btn btn-ghost" id="heroOuterwearBtn">Shop Outerwear</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="values-strip">
+        <div class="container values-grid">
+          <div class="value-item">
+            <strong>Certified Natural Fibers</strong>
+            <span>RWS Merino, Japanese Selvedge &amp; GOTS Organic Cotton</span>
+          </div>
+          <div class="value-item">
+            <strong>Complimentary Shipping</strong>
+            <span>Free express dispatch on orders above $150</span>
+          </div>
+          <div class="value-item">
+            <strong>30-Day Tailored Exchanges</strong>
+            <span>Effortless size swaps &amp; returns from your account</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="catalog" class="catalog-section container">
+        <div class="catalog-header">
+          <div>
+            <span class="eyebrow">CURATED WARDROBE</span>
+            <h2 id="catalogTitle">All Pieces</h2>
+          </div>
+          <p class="results-meta" id="resultsMeta">Loading collection...</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="category-pills" id="categoryPills"></div>
+
+          <div class="filter-controls">
+            <label class="select-wrap">
+              <span>Size</span>
+              <select id="sizeFilter" aria-label="Filter by size">
+                <option value="">All Sizes</option>
+                <option value="XS">XS</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="ONE SIZE">One Size</option>
+              </select>
+            </label>
+
+            <label class="select-wrap">
+              <span>Sort</span>
+              <select id="sortSelect" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div id="productGrid" class="product-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="newsletter-section">
+        <div class="container newsletter-inner">
+          <div>
+            <span class="eyebrow">THE ATELIER JOURNAL</span>
+            <h2>Receive 10% off your first wardrobe piece.</h2>
+            <p>Early access to seasonal drops, restock alerts, and garment care notes.</p>
+          </div>
+          <form id="newsletterForm" class="newsletter-form">
+            <input
+              type="email"
+              id="newsletterEmail"
+              required
+              placeholder="Enter your email address"
+              aria-label="Email address for newsletter"
+            />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="brand-logo">ATELIER VERA</div>
+          <p class="footer-note">
+            Contemporary clothing engineered for longevity, movement, and quiet confidence.
+          </p>
+        </div>
+        <div>
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="#catalog" data-footer-cat="Outerwear">Outerwear</a></li>
+            <li><a href="#catalog" data-footer-cat="Knitwear">Knitwear</a></li>
+            <li><a href="#catalog" data-footer-cat="Essentials">Essentials</a></li>
+            <li><a href="#catalog" data-footer-cat="Accessories">Accessories</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Client Care</h4>
+          <ul>
+            <li><button class="text-btn" id="footerTrackOrderBtn">Track Order</button></li>
+            <li><button class="text-btn" id="footerAccountBtn">My Account</button></li>
+            <li><span>Shipping &amp; Returns</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Atelier</h4>
+          <ul>
+            <li><span>New York · Milan · Tokyo</span></li>
+            <li><span>care@ateliervera.studio</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>&copy; 2026 Atelier Vera. All rights reserved.</span>
+        <span id="apiStatusIndicator" class="api-status">Checking API...</span>
+      </div>
+    </footer>
+
+    <!-- Slide-over Shopping Bag Drawer -->
+    <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" hidden>
+      <div class="drawer-header">
+        <h3>Shopping Bag <span id="drawerItemCount">(0)</span></h3>
+        <button class="close-btn" id="closeCartBtn" aria-label="Close bag">&times;</button>
+      </div>
+
+      <div class="shipping-progress" id="shippingProgress"></div>
+
+      <div class="drawer-body" id="cartItemsContainer"></div>
+
+      <div class="drawer-footer" id="cartFooter">
+        <form id="promoForm" class="promo-form">
+          <input type="text" id="promoInput" placeholder="Promo code (e.g. WELCOME10)" />
+          <button type="submit" class="btn btn-secondary">Apply</button>
+        </form>
+        <div id="promoMessage" class="promo-message"></div>
+
+        <div class="totals-list" id="cartTotals"></div>
+        <button class="btn btn-primary btn-block" id="checkoutBtn">Proceed to Checkout</button>
+      </div>
+    </aside>
+
+    <!-- Product Detail Modal -->
+    <div class="modal-backdrop" id="productModalBackdrop" hidden>
+      <div class="modal product-modal" role="dialog" aria-modal="true" aria-labelledby="modalProductName">
+        <button class="close-btn modal-close" id="closeProductModal" aria-label="Close">&times;</button>
+        <div class="product-modal-grid" id="productModalContent"></div>
+      </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-backdrop" id="checkoutModalBackdrop" hidden>
+      <div class="modal checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle">
+        <button class="close-btn modal-close" id="closeCheckoutModal" aria-label="Close">&times;</button>
+        <div id="checkoutModalContent"></div>
+      </div>
+    </div>
+
+    <!-- Account & Orders Modal -->
+    <div class="modal-backdrop" id="accountModalBackdrop" hidden>
+      <div class="modal account-modal" role="dialog" aria-modal="true" aria-labelledby="accountModalTitle">
+        <button class="close-btn modal-close" id="closeAccountModal" aria-label="Close">&times;</button>
+        <div id="accountModalContent"></div>
+      </div>
+    </div>
+
+    <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

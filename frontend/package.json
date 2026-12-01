@@ -1,0 +1,9 @@
+{
+  "name": "atelier-vera-frontend",
+  "version": "1.0.0",
+  "description": "Frontend storefront for Atelier Vera online clothing store",
+  "type": "module",
+  "scripts": {
+    "start": "node dev-server.js"
+  }
+}
